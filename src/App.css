@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #1f2937;
+}
+
+.mobile-container {
+  width: 375px;
+  min-height: 100vh;
+  max-width: 100%;
+  background: white;
+}
+.create-btn{
+    width:100%;
+    background:#6C25FF;
+    color:#fff;
+    border:none;
+    height:46px;
+    border-radius:6px;
+}
+.create-btn:hover{
+     background:#3f03b8;
+    color:#fff;
+}
+.login-btn{
+    width:100%;
+    background:#CEBAFB;
+    color:#1D2226;
+    border:none;
+    height:46px;
+    border-radius:6px;
+}
+.login-btn:hover{
+    background-color: #af8ffb;
+}
+.home-text{
+    max-width:240px;
+    color:#8A8A8A;
+}
+
+.require{
+    color: red;
+}
+.input-box{
+    position: relative;
+    margin: 25px 0px;
+}
+.input-box label{
+    position: absolute;
+    background-color:white;
+    color: #3f03b8;
+    top:-14px;
+    left:14px;
+}
+.input-box input{
+    height:40px;
+    border-radius:8px;
+    box-shadow:none !important;
+    
+}
+.input-box input:focus{
+    border-color:#6C25FF;
+}
+.check-required{
+    font-size: 9px;
+    color: red;
+    position: relative;
+}
+.check-required{
+    position: absolute;
+    bottom: -12px;
+    left: 4px;
+}
+.is-invalid{
+    border-color: red;
+}
+.btn-container{
+    position: fixed;
+    bottom: 30px;
+    width: 375px;
+    left: 10;
+    display: flex;
+    
+}
+.w-90{
+    width: 90%;
+}
+
+.profile-img{
+    width: 100px;
+    height: 100px;
+    
+}
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
