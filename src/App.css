@@ -79,12 +79,10 @@ body {
     border-color: red;
 }
 .btn-container{
-    position: fixed;
-    bottom: 30px;
-    width: 375px;
-    left: 10;
+
     display: flex;
-    
+    justify-content: center;
+    padding: 30px 0;
 }
 .w-90{
     width: 90%;
